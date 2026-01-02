@@ -1,0 +1,88 @@
+# FanZone Morocco Hotel Recommendation System Configuration
+
+application:
+  name: "FanZone Morocco"
+  version: "1.0.0"
+  environment: "development"
+  debug: true
+
+server:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 4
+  reload: true
+
+database:
+  host: "localhost"
+  port: 3306
+  name: "fanzone_hotels"
+  user: "root"
+  password: "password"
+  pool_size: 10
+  max_overflow: 20
+  echo: false
+
+ai:
+  model_type: "content_based"
+  similarity_threshold: 0.3
+  max_recommendations: 5
+  
+  weights:
+    facilities: 0.4
+    budget: 0.3
+    star_rating: 0.2
+    distance: 0.1
+  
+  content_based:
+    use_tfidf: true
+    min_features: 1
+    max_features: 1000
+    
+  collaborative:
+    enabled: false
+    min_user_ratings: 10
+
+openai:
+  api_key: "${OPENAI_API_KEY}"
+  model: "gpt-3.5-turbo"
+  max_tokens: 150
+  temperature: 0.7
+  timeout: 30
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/app.log"
+  max_size: 10485760  # 10MB
+  backup_count: 5
+
+cors:
+  origins:
+    - "http://localhost:3000"
+    - "http://127.0.0.1:3000"
+    - "http://localhost:8000"
+  allow_credentials: true
+  allow_methods: ["*"]
+  allow_headers: ["*"]
+
+cache:
+  enabled: true
+  ttl: 300  # 5 minutes
+  redis_host: "localhost"
+  redis_port: 6379
+
+rate_limit:
+  enabled: true
+  requests_per_minute: 60
+  burst_limit: 100
+
+analytics:
+  enabled: true
+  track_searches: true
+  track_recommendations: true
+  anonymize_ip: true
+
+security:
+  api_key_required: false
+  allowed_ips: []
+  ssl_enabled: false

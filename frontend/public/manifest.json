@@ -1,0 +1,26 @@
+{
+  "short_name": "FanZone Morocco",
+  "name": "FanZone Morocco - Hotel Recommendation System",
+  "description": "AI-powered hotel recommendations for football fans visiting Morocco for CAN 2025 & World Cup 2030",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1a5276",
+  "background_color": "#ffffff"
+}

@@ -1,0 +1,177 @@
+# Moroccan Host Cities Configuration
+
+cities:
+  Casablanca:
+    arabic_name: "الدار البيضاء"
+    stadium: "Stade Mohammed V"
+    stadium_capacity: 67000
+    coordinates:
+      latitude: 33.5731
+      longitude: -7.5898
+    teams:
+      - "Raja Casablanca"
+      - "Wydad Athletic Club"
+    description: "Economic capital of Morocco, largest city"
+    population: 3700000
+    airports:
+      - "Mohammed V International Airport (CMN)"
+    train_stations:
+      - "Casa-Voyageurs"
+      - "Casa-Port"
+    notable_features:
+      - "Hassan II Mosque"
+      - "Corniche"
+      - "Morocco Mall"
+    hotel_zones:
+      - "City Center"
+      - "Corniche"
+      - "Maarif"
+      - "Anfa"
+
+  Rabat:
+    arabic_name: "الرباط"
+    stadium: "Stade Moulay Abdallah"
+    stadium_capacity: 53000
+    coordinates:
+      latitude: 33.9692
+      longitude: -6.8603
+    teams:
+      - "FAR Rabat"
+      - "FUS Rabat"
+    description: "Capital city of Morocco"
+    population: 1900000
+    airports:
+      - "Rabat-Salé Airport (RBA)"
+    train_stations:
+      - "Rabat-Ville"
+      - "Rabat-Agdal"
+    notable_features:
+      - "Hassan Tower"
+      - "Kasbah of the Udayas"
+      - "Chellah"
+    hotel_zones:
+      - "City Center"
+      - "Hassan"
+      - "Agdal"
+      - "Souissi"
+
+  Marrakech:
+    arabic_name: "مراكش"
+    stadium: "Stade de Marrakech"
+    stadium_capacity: 45240
+    coordinates:
+      latitude: 31.7099
+      longitude: -7.9835
+    teams:
+      - "Kawkab Marrakech"
+    description: "Tourist capital, known as the Red City"
+    population: 1100000
+    airports:
+      - "Marrakech-Menara Airport (RAK)"
+    train_stations:
+      - "Marrakech Railway Station"
+    notable_features:
+      - "Jemaa el-Fnaa"
+      - "Koutoubia Mosque"
+      - "Bahia Palace"
+    hotel_zones:
+      - "Medina"
+      - "Gueliz"
+      - "Hivernage"
+      - "Palmeraie"
+
+  Agadir:
+    arabic_name: "أڭادير"
+    stadium: "Stade Adrar"
+    stadium_capacity: 45380
+    coordinates:
+      latitude: 30.4189
+      longitude: -9.5766
+    teams:
+      - "Hassania Agadir"
+    description: "Beach resort city on Morocco's southern coast"
+    population: 1000000
+    airports:
+      - "Agadir-Al Massira Airport (AGA)"
+    train_stations: []
+    notable_features:
+      - "Agadir Beach"
+      - "Kasbah"
+      - "Valley of the Birds"
+    hotel_zones:
+      - "Beachfront"
+      - "City Center"
+      - "Tourist Zone"
+
+  Tangier:
+    arabic_name: "طنجة"
+    stadium: "Stade Ibn Batouta"
+    stadium_capacity: 65000
+    coordinates:
+      latitude: 35.7595
+      longitude: -5.8340
+    teams:
+      - "Ittihad Tanger"
+    description: "Gateway to Africa, strategic port city"
+    population: 1200000
+    airports:
+      - "Tangier Ibn Battouta Airport (TNG)"
+    train_stations:
+      - "Tangier-Ville"
+    notable_features:
+      - "Hercules Caves"
+      - "Kasbah Museum"
+      - "Cap Spartel"
+    hotel_zones:
+      - "City Center"
+      - "Malabata"
+      - "Old Medina"
+
+  Fes:
+    arabic_name: "فاس"
+    stadium: "Stade de Fès"
+    stadium_capacity: 45000
+    coordinates:
+      latitude: 34.0331
+      longitude: -5.0003
+    teams:
+      - "MAS Fez"
+      - "Wydad Fez"
+    description: "Cultural and spiritual capital"
+    population: 1400000
+    airports:
+      - "Fes-Saïss Airport (FEZ)"
+    train_stations:
+      - "Fes Railway Station"
+    notable_features:
+      - "Fes el Bali (Old Medina)"
+      - "Al-Qarawiyyin University"
+      - "Chouara Tannery"
+    hotel_zones:
+      - "Medina"
+      - "Ville Nouvelle"
+      - "Aïn Chkef"
+
+events:
+  can_2025:
+    start_date: "2025-06-15"
+    end_date: "2025-07-13"
+    participating_teams: 24
+    matches_per_city: 8
+    estimated_visitors: 500000
+
+  world_cup_2030:
+    start_date: "2030-06-08"
+    end_date: "2030-07-21"
+    participating_teams: 48
+    matches_per_city: 12
+    estimated_visitors: 2000000
+
+transportation:
+  train_lines:
+    - "Casablanca - Rabat - Tangier"
+    - "Casablanca - Rabat - Fes"
+    - "Casablanca - Marrakech"
+  
+  stadium_shuttles: true
+  parking_capacity: 50000
